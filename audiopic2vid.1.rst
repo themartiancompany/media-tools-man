@@ -27,40 +27,42 @@
    If not, see <https://www.gnu.org/licenses/>.
 
 
-=============================
-ethereum-address-validate
-=============================
+============================
+audiopic2vid
+============================
 
---------------------------------------------------------------
-Ethereum address validator
---------------------------------------------------------------
-:Version: ethereum-address-validate |version|
+------------------------------------------------------------------
+Make slideshow
+------------------------------------------------------------------
+:Version: audiopic2vid |version|
 :Manual section: 1
 
 
 Synopsis
 ========
 
-ethereum-address-validate *address* *[options]*
+audiopic2vid *[options]* *output-video* *input-sound* *[input-pictures]*
 
 
 Description
 ===========
 
-Checks whether an address is valid.
+    ""
 
 
 Options
 =======
 
--h, --help                                    Display help.
--v, --verbose                                 Enable verbose output
-
+-n          Normalization type. Can be 'max' and
+            'min'.
+-t          Span type. Can be 'uniform'.
+-h          This help.
+-v          Enable verbose output
 
 Bugs
 ====
 
-https://github.com/themartiancompany/evm-contracts-tools/-/issues
+https://github.com/themartiancompany/media-tools/-/issues
 
 
 Copyright
@@ -68,16 +70,10 @@ Copyright
 
 Copyright Pellegrino Prevete. AGPL-3.0.
 
+
 See also
 ========
 
-* evm-contract-call
-* evm-contract-deployer-get
-* evm-contract-deployment-address
-* evm-contract-deployments-dir
-* evm-contract-deployment-networks
-* evm-contract-deployment-versions
-* evm-contracts-abi-get
-* evm-wallet
+* mkmedia
 
 .. include:: variables.rst

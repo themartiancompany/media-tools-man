@@ -27,59 +27,54 @@
    If not, see <https://www.gnu.org/licenses/>.
 
 
-=================================
-evm-contract-deployments-dir
-=================================
+============================
+mkmedia
+============================
 
-------------------------------------------------------------------------------
-Ethereum Virtual Machine (EVM) contract deployments directory discovery tool
-------------------------------------------------------------------------------
-:Version: evm-contract-deployments-dir |version|
+------------------------------------------------------------------
+Make media
+------------------------------------------------------------------
+:Version: mkmedia |version|
 :Manual section: 1
+
 
 Synopsis
 ========
 
-evm-contract-deployments-dir *[options]* *app-name*
+mkmedia *[options]* *out-video* *in-audio* *in-video*
+
 
 Description
 ===========
 
-Returns default deployments directory for an application
-
-
+Combines an audio and video file
 
 
 Options
 =======
 
--u, --user-level        Returns user-level location for
-                        an application deployments.
-                        Defaults to 'n'.
-
--h                      Displays help.
--c                      Enable color output
--v                      Enable verbose output
+-m                   Audio mode ('replace', 'overlap').
+-e                   Whether to encode the resulting video
+                     or use encoder from input media.
+-h                   This message.
+-v                   Enable verbose output
 
 Bugs
 ====
 
-https://github.com/themartiancompany/evm-contracts-tools/-/issues
+https://github.com/themartiancompany/media-tools/-/issues
+
 
 Copyright
 =========
 
 Copyright Pellegrino Prevete. AGPL-3.0.
 
+
 See also
 ========
 
-* evm-contract-call
-* evm-contract-deployment-address
-* evm-contract-deployments-dir
-* evm-contract-deployment-networks
-* evm-contract-deployment-versions
-* evm-contracts-abi-get
-* evm-wallet
+* audiopic2vid
+* mkslideshow
 
 .. include:: variables.rst

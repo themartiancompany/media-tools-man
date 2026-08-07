@@ -28,7 +28,7 @@
 
 
 ==============================================
-EVM Contracts Tools manuals authors
+Media Tools manuals authors
 ==============================================
 
 * Pellegrino Prevete
