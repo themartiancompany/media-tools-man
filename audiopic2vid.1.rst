@@ -26,6 +26,7 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
 
 ============================
 audiopic2vid
@@ -53,7 +54,7 @@ Create slideshow with sound.
 Options
 =======
 
--n normalizationtype, --normalization-type type
+-n normalization-type, --normalization-type type
 
   Normalization type. Can be *max* and *min*.
 
@@ -84,6 +85,24 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* mkmedia
+* :man:`hflip`
+
+  Horizontally flips a media file.
+
+* :man:`mediaclip`
+
+  Cut media files.
+
+* :man:`subadd`
+
+  Adds subtitles to a video file.
+
+* :man: `volumechange`
+
+  Changes volume of a media file.
+
+* :man: `ytclip`
+
+  Cuts clips from video URL parsed by the yt-dlp program (downloader for popular video platforms like YouTube).
 
 .. include:: variables.rst

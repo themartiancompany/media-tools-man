@@ -26,6 +26,7 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
 
 ===============
 audioverlap
@@ -47,7 +48,7 @@ audioverlap *[option]* *out-file* *[in-file]*
 Description
 ===========
 
-Overlay audio media files.
+Overlays audio media files.
 
 Arguments
 ==========
@@ -90,10 +91,30 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* *mkaudiopic2vid*
- 
-:doc: `mediaclip`
+* :man:`audiopic2vid`, :man:`mkslideshow`
 
-* *mkmedia*
+  Creates slideshow with sound.
+
+* :man:`mediaclip`
+
+  Cut media files.
+
+* :man:`mkmedia`
+
+  Combines an audio and video file.
+
+* :man:`subadd`
+
+  Adds subtitles to a video file.
+
+* :man: `volumechange`
+
+  Changes volume of a media file.
+
+* :man: `ytclip`
+
+  Cuts clips from video URL parsed by the yt-dlp program (downloader for popular video platforms like YouTube).
+
+
 
 .. include:: variables.rst
