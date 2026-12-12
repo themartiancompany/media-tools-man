@@ -26,6 +26,7 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
 
 ============================
 mkmedia
@@ -47,17 +48,31 @@ mkmedia *[options]* *out-video* *in-audio* *in-video*
 Description
 ===========
 
-Combines an audio and video file
+Combines an audio and video file.
 
 
 Options
-=======
+==========
 
--m                   Audio mode ('replace', 'overlap').
--e                   Whether to encode the resulting video
-                     or use encoder from input media.
--h                   This message.
--v                   Enable verbose output
+-m audio-mode, --audio-mode mode
+
+  Audio mode. It can be 'replace' or 'overlap'.
+  Defaults to 'replace'. 
+
+
+-e, --video-encode
+
+  Whether to re-encode the resulting video
+  or to use the previous encoding from input media.
+
+
+-h, --help
+
+  This message.
+
+-v, --verbose
+
+  Enable verbose output.
 
 Bugs
 ====
@@ -74,7 +89,24 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* audiopic2vid
-* mkslideshow
+* :man:`audiopic2vid`, :man:`mkslideshow`
+
+Create slideshow with sound.
+
+* :man:`mediaclip`
+
+  Cut media files.
+
+* :man:`mkmedia`
+
+  Combines an audio and video file.
+
+* :man: `volumechange`
+
+  Changes volume of a media file.
+
+* :man: `ytclip`
+
+  Cuts clips from video URL parsed by the yt-dlp program (downloader for popular video platforms like YouTube).
 
 .. include:: variables.rst
