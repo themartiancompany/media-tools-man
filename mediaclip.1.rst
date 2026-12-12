@@ -38,20 +38,6 @@ mediaclip
 :Manual section: 1
 
 
-Usage:
-  ${app_name}
-    [options]
-    <in-file>
-    <cut-start>
-    <cut-length>
-    <out-file>
-
-  options:
-     -s          Output to stdout.
-     -h          This message.
-     -v          Enable verbose output.
-
-
 Synopsis
 ========
 
