@@ -58,13 +58,16 @@ Options
 
   Normalization type. Can be *max* and *min*.
 
--t span-type --span-type type
+
+-t span-type, --span-type type
 
   Span type. Can be *uniform*.
+
 
 -h, --help
 
   Display command help.
+
 
 -v, --verbose
 
