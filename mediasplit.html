@@ -1,0 +1,516 @@
+<!-- Creator     : groff version 1.24.1 -->
+<!-- CreationDate: Sat Dec 12 16:07:02 2026 -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta name="generator" content="groff -Thtml, see www.gnu.org">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Content-Style" content="text/css">
+<style type="text/css">
+       p       { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       pre     { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       table   { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       h1      { text-align: center }
+</style>
+<title>crop</title>
+
+</head>
+<body>
+
+<h1 align="center">crop</h1>
+
+<a href="#Name">Name</a><br>
+<a href="#Synopsis">Synopsis</a><br>
+<a href="#Description">Description</a><br>
+<a href="#Arguments">Arguments</a><br>
+<a href="#Split modes">Split modes</a><br>
+<a href="#Options">Options</a><br>
+<a href="#Bugs">Bugs</a><br>
+<a href="#Copyright">Copyright</a><br>
+<a href="#See also">See also</a><br>
+
+<hr>
+
+
+<h2>Name
+<a name="Name"></a>
+</h2>
+
+
+<p style="margin-left:6%; margin-top: 1em">crop - Crops
+videos</p>
+
+<h2>Synopsis
+<a name="Synopsis"></a>
+</h2>
+
+
+<p style="margin-left:6%; margin-top: 1em">mediasplit
+<i>[option] in-file</i> ( <i>out-prefix</i> )</p>
+
+<h2>Description
+<a name="Description"></a>
+</h2>
+
+
+<p style="margin-left:6%; margin-top: 1em">Split media
+files.</p>
+
+<h2>Arguments
+<a name="Arguments"></a>
+</h2>
+
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="6%">
+
+
+<p style="margin-top: 1em"><i>box-x</i></p></td>
+<td width="85%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Box left upper
+vertex x position.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="6%">
+
+
+<p style="margin-top: 1em"><i>box-y</i></p></td>
+<td width="85%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Box left upper
+vertex y position.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="11%">
+
+
+<p style="margin-top: 1em"><i>box-width</i></p></td>
+<td width="80%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Box width in
+pixel. Defaults to half of the input video.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="12%">
+
+
+<p style="margin-top: 1em"><i>box-height</i></p></td>
+<td width="79%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Box height in
+pixel. Defaults to half of the input video.</p>
+
+<h2>Split modes
+<a name="Split modes"></a>
+</h2>
+
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="9%">
+
+
+<p style="margin-top: 1em"><i>uniform</i></p></td>
+<td width="82%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">To split the
+media in a given amount of uniformly sized chunks.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="6%">
+
+
+<p style="margin-top: 1em"><i>fixed</i></p></td>
+<td width="85%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">To split the
+media in chunks of a given length.</p>
+
+<h2>Options
+<a name="Options"></a>
+</h2>
+
+
+<p style="margin-left:6%; margin-top: 1em"><b>-y</b>,
+<b>--overwrite</b></p>
+
+<p style="margin-left:15%;">Do not ask if to overwrite
+output. Defaults to &quot;y&quot; if the verbose option is
+not activated as well.</p>
+
+
+<p style="margin-left:6%;"><b>-m&nbsp;</b><i>split-mode</i>,&nbsp;<b>--split-mode&nbsp;</b><i>mode</i></p>
+
+<p style="margin-left:15%;">Split mode. It can be
+<i>uniform</i> and <i>fixed</i>.</p>
+
+
+<p style="margin-left:6%;"><b>-n&nbsp;</b><i>chunks-amount</i>,&nbsp;<b>--chunks-amount&nbsp;</b><i>amount</i></p>
+
+<p style="margin-left:15%;">Amount of uniform chunks in
+which the media has to be split when 'uniform' split mode is
+selected. Defaults to splitting in half (2).</p>
+
+
+<p style="margin-left:6%;"><b>-l&nbsp;</b><i>length</i>,&nbsp;<b>--chunks-length&nbsp;</b><i>length</i></p>
+
+<p style="margin-left:15%;">Length of the chunks in seconds
+in which the media has to be split when 'fixed' split mode
+is selected. Defaults to 10 minutes (600 seconds).</p>
+
+
+<p style="margin-left:6%;"><b>-r&nbsp;</b><i>chunk-number</i>,&nbsp;<b>--chunks-selected&nbsp;</b><i>chunk-number</i></p>
+
+<p style="margin-left:15%;">Returns only selected
+chunks.</p>
+
+<p style="margin-left:6%; margin-top: 1em">-c, --color,</p>
+
+<p style="margin-left:10%;">Display color output.</p>
+
+<p style="margin-left:6%; margin-top: 1em">-h, --help,</p>
+
+<p style="margin-left:10%;">Display help message.</p>
+
+<p style="margin-left:6%;"><b>-v</b>, <b>--verbose</b></p>
+
+<p style="margin-left:15%;">Enable verbose output.</p>
+
+<h2>Bugs
+<a name="Bugs"></a>
+</h2>
+
+
+
+<p style="margin-left:6%; margin-top: 1em">&lt;https://github.com/themartiancompany/media-tools/-/issues&gt;</p>
+
+<h2>Copyright
+<a name="Copyright"></a>
+</h2>
+
+
+<p style="margin-left:6%; margin-top: 1em">Copyright
+Pellegrino Prevete. AGPL-3.0.</p>
+
+<h2>See also
+<a name="See also"></a>
+</h2>
+
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="31%">
+
+
+<p style="margin-top: 1em"><b>audiopic2vid</b>,
+<b>mkslideshow</b></p> </td>
+<td width="60%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Creates
+slideshow with sound.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="14%">
+
+
+<p style="margin-top: 1em"><b>audioverlap</b></p></td>
+<td width="77%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Overlays audio
+media files.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="5%">
+
+
+<p style="margin-top: 1em"><b>crop</b></p></td>
+<td width="86%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Crop videos.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="6%">
+
+
+<p style="margin-top: 1em"><b>hflip</b></p></td>
+<td width="85%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Horizontally
+flips a media file.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="11%">
+
+
+<p style="margin-top: 1em"><b>mediaclip</b></p></td>
+<td width="80%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Cut media
+files.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="9%">
+
+
+<p style="margin-top: 1em"><b>mkmedia</b></p></td>
+<td width="82%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Combines an
+audio and video file.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="11%">
+
+
+<p style="margin-top: 1em"><b>mktimepad</b></p></td>
+<td width="80%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Adds a black
+time padding to a media file.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em"><b>subadd</b></p></td>
+<td width="84%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Adds subtitles
+to a video file.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="5%"></td>
+<td width="8%">
+</td>
+<td width="74%">
+</td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em"><b>man</b></p></td>
+<td width="5%"></td>
+<td width="8%">
+
+
+<p style="margin-top: 1em"><i>txt2pic</i></p></td>
+<td width="74%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Converts text to
+a picture.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="5%"></td>
+<td width="15%">
+</td>
+<td width="67%">
+</td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em"><b>man</b></p></td>
+<td width="5%"></td>
+<td width="15%">
+
+
+<p style="margin-top: 1em"><i>volumechange</i></p></td>
+<td width="67%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Changes volume
+of a media file.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="5%"></td>
+<td width="7%">
+</td>
+<td width="75%">
+</td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em"><b>man</b></p></td>
+<td width="5%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em"><i>ytclip</i></p></td>
+<td width="75%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Cuts clips from
+video URL parsed by the yt-dlp program (downloader for
+popular video platforms like YouTube).</p>
+<hr>
+</body>
+</html>
