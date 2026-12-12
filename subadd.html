@@ -1,0 +1,293 @@
+<!-- Creator     : groff version 1.24.1 -->
+<!-- CreationDate: Sat Dec 12 13:37:38 2026 -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta name="generator" content="groff -Thtml, see www.gnu.org">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Content-Style" content="text/css">
+<style type="text/css">
+       p       { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       pre     { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       table   { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       h1      { text-align: center }
+</style>
+<title>subadd</title>
+
+</head>
+<body>
+
+<h1 align="center">subadd</h1>
+
+<a href="#Name">Name</a><br>
+<a href="#Synopsis">Synopsis</a><br>
+<a href="#Description">Description</a><br>
+<a href="#Arguments">Arguments</a><br>
+<a href="#Options">Options</a><br>
+<a href="#Bugs">Bugs</a><br>
+<a href="#Copyright">Copyright</a><br>
+<a href="#See also">See also</a><br>
+
+<hr>
+
+
+<h2>Name
+<a name="Name"></a>
+</h2>
+
+
+<p style="margin-left:6%; margin-top: 1em">subadd - Make
+subadd</p>
+
+<h2>Synopsis
+<a name="Synopsis"></a>
+</h2>
+
+
+<p style="margin-left:6%; margin-top: 1em">subadd
+<i>[options] sub-file in-file out-file</i></p>
+
+<h2>Description
+<a name="Description"></a>
+</h2>
+
+
+<p style="margin-left:6%; margin-top: 1em">Adds subtitles
+to a video file.</p>
+
+<h2>Arguments
+<a name="Arguments"></a>
+</h2>
+
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="10%">
+
+
+<p style="margin-top: 1em"><i>sub-file</i></p></td>
+<td width="81%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">The input
+subtitle file. It can be an <i>.srt</i> file or any other
+format supported by <b>ffmpeg</b>.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="9%">
+
+
+<p style="margin-top: 1em"><i>in-file</i></p></td>
+<td width="82%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">The input video
+file to which add subtitles.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="10%">
+
+
+<p style="margin-top: 1em"><i>out-file</i></p></td>
+<td width="81%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">The output file
+with the attached subtitles.</p>
+
+<h2>Options
+<a name="Options"></a>
+</h2>
+
+
+
+<p style="margin-left:6%; margin-top: 1em"><b>-m&nbsp;</b><i>sub-mode</i>,&nbsp;<b>--sub-mode&nbsp;</b><i>mode</i></p>
+
+<p style="margin-left:15%;">Subtitles mode. It can be
+<i>hard</i> or <i>soft</i>. Option <i>hard</i> it will
+impress the subtitles on the video track, <i>soft</i> will
+attach the subtitle file to the video container without
+altering the video track.</p>
+
+<p style="margin-left:6%;"><b>-h</b>, <b>--help</b></p>
+
+<p style="margin-left:15%;">Display command help.</p>
+
+<p style="margin-left:6%;"><b>-v</b>, <b>--verbose</b></p>
+
+<p style="margin-left:15%;">Enable verbose output.</p>
+
+<h2>Bugs
+<a name="Bugs"></a>
+</h2>
+
+
+
+<p style="margin-left:6%; margin-top: 1em">&lt;https://github.com/themartiancompany/media-tools/-/issues&gt;</p>
+
+<h2>Copyright
+<a name="Copyright"></a>
+</h2>
+
+
+<p style="margin-left:6%; margin-top: 1em">Copyright
+Pellegrino Prevete. AGPL-3.0.</p>
+
+<h2>See also
+<a name="See also"></a>
+</h2>
+
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="31%">
+
+
+<p style="margin-top: 1em"><b>audiopic2vid</b>,
+<b>mkslideshow</b></p> </td>
+<td width="60%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Creates
+slideshow with sound.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="11%">
+
+
+<p style="margin-top: 1em"><b>mediaclip</b></p></td>
+<td width="80%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Cut media
+files.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="9%">
+
+
+<p style="margin-top: 1em"><b>mkmedia</b></p></td>
+<td width="82%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Combines an
+audio and video file.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="5%"></td>
+<td width="15%">
+</td>
+<td width="67%">
+</td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em"><b>man</b></p></td>
+<td width="5%"></td>
+<td width="15%">
+
+
+<p style="margin-top: 1em"><i>volumechange</i></p></td>
+<td width="67%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Changes volume
+of a media file.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="5%"></td>
+<td width="7%">
+</td>
+<td width="75%">
+</td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em"><b>man</b></p></td>
+<td width="5%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em"><i>ytclip</i></p></td>
+<td width="75%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">Cuts clips from
+video URL parsed by the yt-dlp program (downloader for
+popular video platforms like YouTube).</p>
+<hr>
+</body>
+</html>
