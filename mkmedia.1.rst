@@ -91,15 +91,15 @@ See also
 
 * :man:`audiopic2vid`, :man:`mkslideshow`
 
-Create slideshow with sound.
+  Creates slideshow with sound.
 
 * :man:`mediaclip`
 
   Cut media files.
 
-* :man:`mkmedia`
+* :man:`subadd`
 
-  Combines an audio and video file.
+  Adds subtitles to a video file.
 
 * :man: `volumechange`
 

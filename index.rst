@@ -37,14 +37,15 @@ Media Tools manual pages
 .. [4]  `mkmedia`_
 .. [5]  `mkslideshow`_
 .. [6]  `mktimepad`_
-.. [7]  `volumechange`_
-.. [8]  `ytclip`_
+.. [7]  `subadd`_
+.. [8]  `volumechange`_
+.. [9]  `ytclip`_
 
 
 See also
 ============
 
-.. [9]  `Media Tools Github git repository`_
+.. [10]  `Media Tools Github git repository`_
 
 Bugs
 =======
