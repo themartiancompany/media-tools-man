@@ -81,9 +81,9 @@ build-man:
 	echo \
 	  "$${PWD}"; \
 	sed \
-	  "/audiopic2vid/mkslideshow/g" \
+	  "s/audiopic2vid/mkslideshow/g" \
 	  "$${PWD}/audiopic2vid.1.rst" > \
-	  "$${PWD}/build/mkslideshow.1.rst"
+	  "$${PWD}/mkslideshow.1.rst"
 	for _file in $(MAN_FILES); do \
 	  rst2man \
 	    "$${PWD}/$${_file}" \
@@ -123,9 +123,11 @@ build-gh-pages:
 	true; \
 	cd \
 	  "build"; \
+        ls \
+	  -lsh; \
 	for _file in $(MAN_FILES); do \
 	  cat \
-	    "$${_file%.rst}" | \
+	    "$${PWD}/$${_file%.rst}" | \
 	    groff \
 	      -mandoc \
 	      -T \
