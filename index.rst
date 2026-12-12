@@ -32,30 +32,23 @@ Media Tools manual pages
 =====================================================================
 
 .. [1]  `audiopic2vid`_
-.. [2]  `mediaclip`_
-.. [3]  `mkmedia`_
-.. [4]  `mktimepad`_
-.. [5]  `evmfs.js`_
-.. [6]  `evmfs.js.ccget`_
-.. [7]  `evmfs.js.check`_
-.. [8]  `evmfs.js.get`_
-.. [9]  `evmfs.js.index`_
-.. [10]  `evmfs.js.lock`_
-.. [11]  `evmfs.js.publish`_
-.. [12]  `evmfs.js.publish.bulk`_
-.. [13]  `evmfs.js.verify`_
+.. [2]  `audioverlap`_
+.. [3]  `mediaclip`_
+.. [4]  `mkmedia`_
+.. [5]  `mkslideshow`_
+.. [6]  `mktimepad`_
+.. [7]  `volumechange`_
 
 
 See also
 ============
 
-.. [14]  `EVMFS documentation`_
-.. [15]  `EVMFS Github git repository`_
+.. [8]  `Media Tools Github git repository`_
 
 Bugs
 =======
 
-https://github.com/themartiancompany/evmfs/-/issues
+https://github.com/themartiancompany/media-tools/-/issues
 
 
 Copyright
