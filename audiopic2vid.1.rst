@@ -47,17 +47,27 @@ audiopic2vid *[options]* *output-video* *input-sound* *[input-pictures]*
 Description
 ===========
 
-    ""
+Create slideshow with sound.
 
 
 Options
 =======
 
--n          Normalization type. Can be 'max' and
-            'min'.
--t          Span type. Can be 'uniform'.
--h          This help.
--v          Enable verbose output
+-n normalizationtype, --normalization-type type
+
+  Normalization type. Can be *max* and *min*.
+
+-t span-type --span-type type
+
+  Span type. Can be *uniform*.
+
+-h, --help
+
+  Display command help.
+
+-v, --verbose
+
+  Enable verbose output.
 
 Bugs
 ====
