@@ -13,5 +13,7 @@
      insert.domain.here/mktimepad.html
 .. _volumechange:
      insert.domain.here/volumechange.html
+.. _ytclip:
+     insert.domain.here/ytclip.html
 .. _Media Tools Github git repository:
      https://github.com/themartiancompany/media-tools
