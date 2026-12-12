@@ -30,6 +30,10 @@ The [Media Tools](
   https://github.com/themartiancompany/media-tools)
 manuals.
 
+The manuals can be browser in HTML format on
+[Github pages](
+  https://themartiancompany.github.io/media-tools-man).
+
 ## Installation
 
 The manuals in this source repo
