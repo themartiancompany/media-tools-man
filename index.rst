@@ -32,6 +32,9 @@ Media Tools manual pages
 =====================================================================
 
 .. [1]  `audiopic2vid`_
+
+         Create slideshow with sound.
+
 .. [2]  `audioverlap`_
 .. [3]  `crop`_
 .. [4]  `hflip`_
@@ -41,14 +44,15 @@ Media Tools manual pages
 .. [8]  `mkslideshow`_
 .. [9]  `mktimepad`_
 .. [10]  `subadd`_
-.. [11]  `volumechange`_
-.. [12]  `ytclip`_
+.. [11]  `txt2pic`_
+.. [12]  `volumechange`_
+.. [13]  `ytclip`_
 
 
 See also
 ============
 
-.. [13]  `Media Tools Github git repository`_
+.. [14]  `Media Tools Github git repository`_
 
 Bugs
 =======
