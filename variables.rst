@@ -11,6 +11,8 @@
      insert.domain.here/mkslideshow.html
 .. _mktimepad:
      insert.domain.here/mktimepad.html
+.. _subadd:
+     insert.domain.here/subadd.html
 .. _volumechange:
      insert.domain.here/volumechange.html
 .. _ytclip:
