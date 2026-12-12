@@ -26,6 +26,10 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. meta::
+   :og:title: Media tools manual pages
+.. meta::
+   :og:description: Media tools programs manuals.
 
 =====================================================================
 Media Tools manual pages
