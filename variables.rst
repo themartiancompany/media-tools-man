@@ -2,7 +2,7 @@
 .. _audiopic2vid:
      insert.domain.here/audiopic2vid.html
 .. _audioverlap:
-     insert.domain.here/audiopic2vid.html
+     insert.domain.here/audioverlap.html
 .. _crop:
      insert.domain.here/crop.html
 .. _hflip:

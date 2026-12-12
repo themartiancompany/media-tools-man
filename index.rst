@@ -31,7 +31,7 @@
 Media Tools manual pages
 =====================================================================
 
-.. [1]  `audiopic2vid, mkslideshow`_
+.. [1]  `audiopic2vid`_
 
          Creates slideshow with sound.
 
