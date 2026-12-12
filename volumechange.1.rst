@@ -49,6 +49,21 @@ Description
 
 Change volume of a media file.
 
+Arguments
+==========
+
+* *in-file*
+
+  The input file.
+
+* *volume-scale*
+
+  The desired volume scale as percentage from current volume.
+
+* *out-file*
+
+  The output file path. If not given will write the new
+  file as same input file name plus '.*percentage*.volume'.
 
 Options
 ========
