@@ -95,9 +95,21 @@ See also
 
   Creates slideshow with sound.
 
+* :man:`crop`
+
+  Crop videos.
+
+* :man:`hflip`
+
+  Horizontally flips a media file.
+
 * :man:`mediaclip`
 
   Cut media files.
+
+* :man:`mediasplit`
+
+  Splits media files.
 
 * :man:`mkmedia`
 
@@ -107,6 +119,10 @@ See also
 
   Adds subtitles to a video file.
 
+* :man: `txt2pic`
+
+  Converts text to a picture.
+
 * :man: `volumechange`
 
   Changes volume of a media file.
@@ -114,7 +130,5 @@ See also
 * :man: `ytclip`
 
   Cuts clips from video URL parsed by the yt-dlp program (downloader for popular video platforms like YouTube).
-
-
 
 .. include:: variables.rst

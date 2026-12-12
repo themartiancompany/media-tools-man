@@ -26,6 +26,7 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
 
 ===============
 mediaclip
@@ -74,7 +75,44 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* mkaudiopic2vid
-* mkmedia
+* :man:`audiopic2vid`, :man:`mkslideshow`
+
+  Creates slideshow with sound.
+
+* :man:`audioverlap`
+
+  Overlays audio media files.
+
+* :man:`crop`
+
+  Crop videos.
+
+* :man:`hflip`
+
+  Horizontally flips a media file.
+
+* :man:`mediasplit`
+
+  Splits media files.
+
+* :man:`mkmedia`
+
+  Combines an audio and video file.
+
+* :man:`subadd`
+
+  Adds subtitles to a video file.
+
+* :man: `txt2pic`
+
+  Converts text to a picture.
+
+* :man: `volumechange`
+
+  Changes volume of a media file.
+
+* :man: `ytclip`
+
+  Cuts clips from video URL parsed by the yt-dlp program (downloader for popular video platforms like YouTube).
 
 .. include:: variables.rst

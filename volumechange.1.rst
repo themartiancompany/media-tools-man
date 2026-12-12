@@ -69,12 +69,25 @@ Arguments
 Options
 ========
 
--s                      Output to stdout.
-                        Not sure it works.
+-s, --out-stdout
 
--h                      This message.
--c                      Enable color output
--v                      Enable verbose output
+  Output to stdout.
+  Not sure it works.
+
+
+-h, --help
+
+   Displays help.
+
+
+-c, --color
+
+  Enable color output.
+
+
+-v, --verbose
+
+  Enable verbose output.
 
 
 Bugs
@@ -92,19 +105,39 @@ See also
 
 * :man:`audiopic2vid`, :man:`mkslideshow`
 
-Create slideshow with sound.
+  Creates slideshow with sound.
+
+* :man:`audioverlap`
+
+  Overlays audio media files.
+
+* :man:`crop`
+
+  Crop videos.
+
+* :man:`hflip`
+
+  Horizontally flips a media file.
 
 * :man:`mediaclip`
 
   Cut media files.
 
+* :man:`mediasplit`
+
+  Splits media files.
+
 * :man:`mkmedia`
 
   Combines an audio and video file.
 
-* :man: `volumechange`
+* :man:`subadd`
 
-  Changes volume of a media file.
+  Adds subtitles to a video file.
+
+* :man: `txt2pic`
+
+  Converts text to a picture.
 
 * :man: `ytclip`
 

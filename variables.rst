@@ -3,8 +3,14 @@
      insert.domain.here/audiopic2vid.html
 .. _audioverlap:
      insert.domain.here/audiopic2vid.html
+.. _crop:
+     insert.domain.here/crop.html
+.. _hflip:
+     insert.domain.here/hflip.html
 .. _mediaclip:
      insert.domain.here/mediaclip.html
+.. _mediasplit:
+     insert.domain.here/mediasplit.html
 .. _mkmedia:
      insert.domain.here/mkmedia.html
 .. _mkslideshow:

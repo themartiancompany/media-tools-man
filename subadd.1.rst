@@ -108,6 +108,18 @@ See also
 
   Creates slideshow with sound.
 
+* :man:`audioverlap`
+
+  Overlays audio media files.
+
+* :man:`crop`
+
+  Crop videos.
+
+* :man:`hflip`
+
+  Horizontally flips a media file.
+
 * :man:`mediaclip`
 
   Cut media files.
@@ -115,6 +127,10 @@ See also
 * :man:`mkmedia`
 
   Combines an audio and video file.
+
+* :man: `txt2pic`
+
+  Converts text to a picture.
 
 * :man: `volumechange`
 

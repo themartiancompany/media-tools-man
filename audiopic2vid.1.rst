@@ -85,6 +85,14 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
+* :man:`audioverlap`
+
+  Overlays audio media files.
+
+* :man:`crop`
+
+  Crop videos.
+
 * :man:`hflip`
 
   Horizontally flips a media file.
@@ -93,9 +101,17 @@ See also
 
   Cut media files.
 
+* :man:`mediasplit`
+
+  Splits media files.
+
 * :man:`subadd`
 
   Adds subtitles to a video file.
+
+* :man: `txt2pic`
+
+  Converts text to a picture.
 
 * :man: `volumechange`
 

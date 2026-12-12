@@ -33,19 +33,22 @@ Media Tools manual pages
 
 .. [1]  `audiopic2vid`_
 .. [2]  `audioverlap`_
-.. [3]  `mediaclip`_
-.. [4]  `mkmedia`_
-.. [5]  `mkslideshow`_
-.. [6]  `mktimepad`_
-.. [7]  `subadd`_
-.. [8]  `volumechange`_
-.. [9]  `ytclip`_
+.. [3]  `crop`_
+.. [4]  `hflip`_
+.. [5]  `mediaclip`_
+.. [6]  `mediasplit`_
+.. [7]  `mkmedia`_
+.. [8]  `mkslideshow`_
+.. [9]  `mktimepad`_
+.. [10]  `subadd`_
+.. [11]  `volumechange`_
+.. [12]  `ytclip`_
 
 
 See also
 ============
 
-.. [10]  `Media Tools Github git repository`_
+.. [13]  `Media Tools Github git repository`_
 
 Bugs
 =======
