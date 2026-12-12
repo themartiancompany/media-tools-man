@@ -59,22 +59,25 @@ build-man:
 
 	mkdir \
 	  -p \
-	  "build"
+	  "build"; \
 	sed \
 	  "s/insert.version.here/$(_VERSION)/g" \
 	  "variables.rst" > \
-	  "build/variables.rst"; \
+	  "build/variables.rst" || \
+	  true; \
 	_DOMAIN="$(_PROJECT).man.$(_MAN_DOMAIN)"; \
 	_GH_DOMAIN="https://$(_GITHUB_NS).github.io/$(_PROJECT)-man"; \
 	cp \
 	  $(MAN_FILES) \
 	  "index.rst" \
-	  "build"; \
+	  "build" || \
+	  true; \
 	if [[ "$(_GITHUB_NS)" != ""  ]]; then \
 	  sed \
 	    "s|insert.domain.here|$${_GH_DOMAIN}|g" \
 	    -i \
-	    "build/variables.rst"; \
+	    "build/variables.rst" || \
+	  true; \
 	fi; \
 	cd \
 	  build; \
@@ -83,7 +86,7 @@ build-man:
 	sed \
 	  "s/audiopic2vid/mkslideshow/g" \
 	  "$${PWD}/audiopic2vid.1.rst" > \
-	  "$${PWD}/mkslideshow.1.rst"
+	  "$${PWD}/mkslideshow.1.rst"; \
 	for _file in $(MAN_FILES); do \
 	  rst2man \
 	    "$${PWD}/$${_file}" \
@@ -137,10 +140,10 @@ build-gh-pages:
 	rst2html \
 	  "$${PWD}/index.rst" \
 	  "$${PWD}/index.html"; \
-	rm \
-	  "$${PWD}/"*.1 \
-	  "$${PWD}/"*".1.rst" \
-	  "$${PWD}/"*".rst"; \
+	#rm \
+	#  "$${PWD}/"*.1 \
+	#  "$${PWD}/"*".1.rst" \
+	#  "$${PWD}/"*".rst"; \
 	git \
 	  add \
 	    *".html"; \
