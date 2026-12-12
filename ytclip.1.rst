@@ -123,6 +123,10 @@ See also
 
   Combines an audio and video file.
 
+* :man: `mktimepad`
+
+  Adds a black time padding to a media file.
+
 * :man:`subadd`
 
   Adds subtitles to a video file.

@@ -48,7 +48,7 @@ audiopic2vid *[options]* *output-video* *input-sound* *[input-pictures]*
 Description
 ===========
 
-Create slideshow with sound.
+Creates slideshow with sound.
 
 
 Options
@@ -104,6 +104,14 @@ See also
 * :man:`mediasplit`
 
   Splits media files.
+
+* :man:`mkmedia`
+
+  Combines an audio and video file.
+
+* :man: `mktimepad`
+
+  Adds a black time padding to a media file.
 
 * :man:`subadd`
 

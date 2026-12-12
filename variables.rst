@@ -19,6 +19,8 @@
      insert.domain.here/mktimepad.html
 .. _subadd:
      insert.domain.here/subadd.html
+.. _txt2pic:
+     insert.domain.here/txt2pic.html
 .. _volumechange:
      insert.domain.here/volumechange.html
 .. _ytclip:

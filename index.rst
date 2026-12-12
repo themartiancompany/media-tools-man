@@ -31,22 +31,59 @@
 Media Tools manual pages
 =====================================================================
 
-.. [1]  `audiopic2vid`_
+.. [1]  `audiopic2vid, mkslideshow`_
 
-         Create slideshow with sound.
+         Creates slideshow with sound.
 
 .. [2]  `audioverlap`_
+
+        Overlays audio media files.
+
 .. [3]  `crop`_
+
+        Crops videos.
+
 .. [4]  `hflip`_
+
+        Horizontally flips a media file.
+
 .. [5]  `mediaclip`_
+
+        Cuts media files.
+
 .. [6]  `mediasplit`_
+
+        Splits media files.
+
 .. [7]  `mkmedia`_
+
+        Combines an audio and video file.
+
 .. [8]  `mkslideshow`_
+
+        Combines an audio and video file.
+        Creates slideshow with sound.
+
 .. [9]  `mktimepad`_
+
+        Adds a black time padding to a media file.
+
 .. [10]  `subadd`_
+
+         Adds subtitles to a video file.
+
 .. [11]  `txt2pic`_
+
+         Converts text to a picture.
+
 .. [12]  `volumechange`_
+
+         Changes volume of a media file.
+
 .. [13]  `ytclip`_
+
+         Cuts clips from video URL parsed by the yt-dlp
+         program (downloader for popular video platforms like YouTube).
 
 
 See also
